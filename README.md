@@ -325,7 +325,7 @@ Useful resources and dependencies that are used in Next.
 - [react-icons](https://www.npmjs.com/package/react-icons): ^5.5.0
 - [react-spinners](https://www.npmjs.com/package/react-spinners): ^0.17.0
 - [resend](https://www.npmjs.com/package/resend): ^6.9.2
-- [sonner](https://www.npmjs.com/package/sonner): ^1.7.4
+- [sonner](https://www.npmjs.com/package/sonner): ^2.0.8
 - [tailwind-merge](https://www.npmjs.com/package/tailwind-merge): ^2.2.0
 - [tailwindcss](https://www.npmjs.com/package/tailwindcss): ^3.3.0
 - [tailwindcss-animate](https://www.npmjs.com/package/tailwindcss-animate): ^1.0.7
